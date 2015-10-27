@@ -1,8 +1,12 @@
-`git clone https://github.com/biomaks/dr_quizz.wiki.git`
+`git clone https://github.com/biomaks/dr_quizz.wiki.git application`
 
-```\folder
+`cp application/Dockerfile .`
+
+```
+\folder
  - \application
- - Dockerfile```
+ - Dockerfile
+```
 
 
-docker build -t biomaks/dr_quizz:0.06 .
+`docker build -t biomaks/dr_quizz:0.06 .`
